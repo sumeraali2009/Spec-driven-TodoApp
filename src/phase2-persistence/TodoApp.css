@@ -1,0 +1,11 @@
+.todo-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  background: #eee;
+  border-radius: 8px;
+}
+.input-section {
+  display: flex;
+  gap: 10px;
+}
